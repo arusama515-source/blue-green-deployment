@@ -1,0 +1,12 @@
+```
+# Logs and temp files
+*.log
+
+# Database
+instance/*.db
+
+# Environment
+.env
+.env.local
+.env.*
+```
